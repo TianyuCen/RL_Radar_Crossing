@@ -1,0 +1,12 @@
+# Only code, dependencies, license and selected checkpoints belong in this tree.
+*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/requirements.txt
+!/*.py
+!/simulation/
+!/simulation/*.py
+!/weights/
+!/weights/*/
+!/weights/*/seed_*.npz
